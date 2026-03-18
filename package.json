@@ -1,0 +1,23 @@
+{
+  "name": "honeypot-detector",
+  "version": "1.0.0",
+  "description": "Detect honeypot tokens and DeFi exploits across EVM chains. Real-time scoring, AI explanations, exploit alerts.",
+  "keywords": [
+    "honeypot",
+    "defi",
+    "security",
+    "ethereum",
+    "token",
+    "rug pull",
+    "smart contract"
+  ],
+  "main": "index.js",
+  "type": "module",
+  "author": "Mila Petrovich",
+  "license": "MIT",
+  "homepage": "https://honeypot-detector.soft-but-savage31.workers.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mila-Petrovich/honeypot-token-detector"
+  }
+}
